@@ -1,0 +1,37 @@
+.hero{
+    padding: 5rem;
+    margin: 20px;
+}
+
+.headline {
+    font-family: var(--header-font);
+    font-size: 90px;
+    line-height: 1.2;
+    margin-top: 6rem;
+}
+
+.subheading {
+    font-family: 'Roboto Mono', regular;
+    font-weight: 400;
+    line-height: 1.5;
+    font-size: 18px;
+    padding: 12px;
+}
+
+.homepagebutton {
+    background-color: white;
+    color: #252424;
+    border: none;
+    border-radius: 24px;
+    padding: 12px 24px;
+    font-size: 16px;
+    margin-top: 2rem;
+    font-family: var(--subheading-font);
+}
+
+.homepagebutton:hover {
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+
+

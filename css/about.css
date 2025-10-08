@@ -1,0 +1,86 @@
+.summary {
+  color: rgb(128, 123, 123);
+}
+
+.skills {
+  background-color: #f6f5f4;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.personal-story-video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0;
+}
+
+.button {
+  background-color: black;
+  font-family: var(--subheading-font);
+  color: white;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 24px;
+  font-size: 16px;
+}
+
+.button:hover {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+h6 {
+  font-weight: 400;
+}
+
+.amazon-logo {
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+}
+
+.testimonial-card {
+  background-color: #f6f5f4;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  padding: 24px;
+  margin: 0 auto;           
+  max-width: 360px;          
+  height: 100%;               
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-4px);
+}
+
+.full-divider {
+  border: none;
+  height: 2px;
+  background-color: black;
+  width: 100v;
+  margin-top: 3rem;
+}
+
+.bi-linkedin, .bi-envelope-fill, .bi-twitter-x {
+  margin-right: 5px;
+  size: 50px;
+}
+
+.bi-twitter-x:hover, .bi-envelope-fill:hover, .bi-linkedin:hover {
+ color: var(--accent-color);
+}
+
+
+
+@media (max-width: 800px) {
+  h2 {
+    text-align: center;
+    display: none;
+  }
+}
+

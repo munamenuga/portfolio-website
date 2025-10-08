@@ -1,0 +1,121 @@
+@font-face {
+  font-family: "pp_editorial_newultralight";
+  src: url("../fonts/ppeditorialnew-ultralight-bf644b21500d0c0-webfont.woff2")
+      format("woff2"),
+    url("../fonts/ppeditorialnew-ultralight-bf644b21500d0c0-webfont.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --header-font: "pp_editorial_newultralight";
+  --subheading-font: "Inter Tight", sans-serif;
+  --body-font: "Roboto", serif;
+  --theme-color: #dd3403;
+  --body-color: #fffbf5;
+  --accent-color: #FE501F;
+}
+
+h1 {
+  font-family: var(--header-font);
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--subheading-font);
+}
+
+body,
+p,
+li {
+  font-family: var(--body-font);
+}
+
+body.index {
+  font-family: var(--subheading-font);
+  font-weight: 200;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  background-color: var(--theme-color);
+  color: #ffffff;
+  text-align: center;
+}
+
+body.about,
+body.projects {
+  font-family: var(--subheading-font);
+  font-weight: 200;
+  min-height: 100vh;
+  padding-top: 10rem;
+  background-color: white;
+  color: black;
+}
+
+body.index .homepagenavbar {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%);
+  z-index: 1000;
+  height: 44px;
+  padding: 0 26px;
+  width: fit-content;
+  align-items: center;
+  opacity: 0.8;
+  border-radius: 24px;
+  background: #DB6F51;
+  backdrop-filter: blur(24px) saturate(180%);
+  border: 0.5px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+
+body.about .navbar,
+body.projects .navbar {
+  position: absolute;
+  top: 3em;
+  left: 50%;
+  transform: translate(-50%);
+  z-index: 1000;
+  height: 44px;
+  padding: 0 24px;
+  width: fit-content;
+  align-items: center;
+  border-radius: 22px;
+  background: black;
+  backdrop-filter: blur(24px) saturate(180%);
+  border: 0.5px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+}
+
+.homepagenavbar a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.homepagenavbar a:hover {
+  color: black;
+}
+
+.navbar a:hover {
+  color: var(--accent-color);
+}
+
+footer {
+  font-family: var(--subheading-font);
+  line-height: 1.2;
+}
