@@ -9,10 +9,22 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Suisse-Intl-Mono";
+  src: url("../fonts/Suisse-Intl-Mono.woff2")
+       format("woff2"),
+    url("../fonts/Suisse-Intl-Mono.woff")
+        format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --header-font: "pp_editorial_newultralight";
   --subheading-font: "Inter Tight", sans-serif;
   --body-font: "Roboto", serif;
+  --nav-font: "Suisse-Intl-Mono";
   --theme-color: #dd3403;
   --body-color: #fffbf5;
   --accent-color: #FE501F;
@@ -37,81 +49,63 @@ li {
 }
 
 body.index {
-  font-family: var(--subheading-font);
-  font-weight: 200;
-  min-height: 100vh;
-  position: relative;
-  overflow-x: hidden;
   background-color: var(--theme-color);
-  color: #ffffff;
   text-align: center;
+  color: white;
 }
 
-body.about,
-body.projects {
-  font-family: var(--subheading-font);
-  font-weight: 200;
-  min-height: 100vh;
-  padding-top: 10rem;
-  background-color: white;
-  color: black;
-}
-
-body.index .homepagenavbar {
-  position: absolute;
-  top: 10%;
+nav {
+  position: relative;
+  margin-top: 49px;
+  top: 1rem;
   left: 50%;
   transform: translate(-50%);
   z-index: 1000;
   height: 44px;
-  padding: 0 26px;
+  padding: 25px 24px;
+  display: flex;
+  justify-content: center;
   width: fit-content;
+  max-width: 80%;
   align-items: center;
   opacity: 0.8;
   border-radius: 24px;
   background: #DB6F51;
   backdrop-filter: blur(24px) saturate(180%);
   border: 0.5px solid rgba(255, 255, 255, 0.15);
-  display: flex;
-  justify-content: center;
-  gap: 32px;
 }
 
-body.about .navbar,
-body.projects .navbar {
-  position: absolute;
-  top: 3em;
-  left: 50%;
-  transform: translate(-50%);
-  z-index: 1000;
-  height: 44px;
-  padding: 0 24px;
-  width: fit-content;
-  align-items: center;
-  border-radius: 22px;
-  background: black;
-  backdrop-filter: blur(24px) saturate(180%);
-  border: 0.5px solid rgba(255, 255, 255, 0.15);
-  display: flex;
-  justify-content: center;
-  gap: 32px;
+nav ul {
+  margin: 0;
+  padding: 0;
 }
 
-.navbar a {
-  text-decoration: none;
+nav li {
+  display: inline;
+  list-style: none;
+  line-height: 1.5;
+  margin-left: 10px;
+  letter-spacing: -0.54px;
+  font-family: var(--nav-font);
+  font-size: 14px;
+}
+
+nav a {
   color: white;
-}
-
-.homepagenavbar a {
   text-decoration: none;
-  color: #ffffff;
+  transition: all 100ms ease-in-out;
 }
 
-.homepagenavbar a:hover {
+nav a:hover{
   color: black;
 }
 
-.navbar a:hover {
+body.about nav, body.projects nav {
+  background-color: black;
+  opacity: 80%;
+}
+
+body.about nav a:hover, body.projects nav a:hover {
   color: var(--accent-color);
 }
 

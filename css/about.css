@@ -1,6 +1,52 @@
-.summary {
-  color: rgb(128, 123, 123);
+body {
+  font-size: 16px;
+  background: white;
+  color: black;
+  line-height: 1.5;
+  display: block;
+  margin: 0;
 }
+
+.layout-container {
+  margin: 0 auto;
+  padding: 0 32px; 
+  max-width: 1274px;
+  width: 100%;
+}
+
+.hero-container {
+  margin-top: 80px;
+  line-height: 24px;
+  margin-bottom: 32px;
+  letter-spacing: normal; 
+}
+
+.hero-heading {
+  font-family: var(--subheading-font);
+  letter-spacing: -0.5px;
+  font-weight: 700;
+  line-height: 48px;
+  font-size: 43px;
+}
+
+.heading-eyebrow {
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.125px;
+  font-family: var(--subheading-font);
+  margin: 8px 0 0;
+}
+
+.hero-subheading {
+  font-family: var(--body-font);
+  font-size: 16px;
+  margin: 12px 0 0;
+  letter-spacing: 0;
+
+}
+
+
 
 .skills {
   background-color: #f6f5f4;
@@ -17,7 +63,7 @@
 
 .button {
   background-color: black;
-  font-family: var(--subheading-font);
+  font-family: "Roboto Mono", monospace;
   color: white;
   border: none;
   border-radius: 24px;
@@ -43,11 +89,11 @@ h6 {
 .testimonial-card {
   background-color: #f6f5f4;
   border-radius: 16px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
   padding: 24px;
-  margin: 0 auto;           
-  max-width: 360px;          
-  height: 100%;               
+  margin: 0 auto;
+  max-width: 360px;
+  height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -55,7 +101,9 @@ h6 {
 }
 
 .testimonial-card:hover {
-  transform: translateY(-4px);
+  background: white;
+  border: 1px solid grey;
+  box-shadow: none;
 }
 
 .full-divider {
@@ -66,16 +114,18 @@ h6 {
   margin-top: 3rem;
 }
 
-.bi-linkedin, .bi-envelope-fill, .bi-twitter-x {
+.bi-linkedin,
+.bi-envelope-fill,
+.bi-twitter-x {
   margin-right: 5px;
   size: 50px;
 }
 
-.bi-twitter-x:hover, .bi-envelope-fill:hover, .bi-linkedin:hover {
- color: var(--accent-color);
+.bi-twitter-x:hover,
+.bi-envelope-fill:hover,
+.bi-linkedin:hover {
+  color: var(--accent-color);
 }
-
-
 
 @media (max-width: 800px) {
   h2 {
@@ -83,4 +133,3 @@ h6 {
     display: none;
   }
 }
-

@@ -1,37 +1,99 @@
-.hero{
-    padding: 5rem;
-    margin: 20px;
+.hero {
+  padding: 90px 0 20px;
+}
+
+.logo {
+  max-height: 40px;
 }
 
 .headline {
-    font-family: var(--header-font);
-    font-size: 90px;
-    line-height: 1.2;
-    margin-top: 6rem;
+  font-family: var(--header-font);
+  font-size: 96px;
+  line-height: 1.2;
+  letter-spacing: -3.84px;
+  gap: 24px;
 }
 
-.subheading {
-    font-family: 'Roboto Mono', regular;
-    font-weight: 400;
-    line-height: 1.5;
-    font-size: 18px;
-    padding: 12px;
+.frame{
+  width: 120px;
+}
+
+.secondframe {
+  width: 200px;
 }
 
 .homepagebutton {
-    background-color: white;
-    color: #252424;
-    border: none;
-    border-radius: 24px;
-    padding: 12px 24px;
-    font-size: 16px;
-    margin-top: 2rem;
-    font-family: var(--subheading-font);
+  font-family: "Roboto Mono", monospace;
+  background-color: white;
+  width: 213px;
+  height: 46px;
+  padding: 17px 14px;
+  margin-top: 48px;
+  border: none;
+  border-radius: 32px;
+  font-size: 14px;
+  gap: 8px;
+  font-weight: 450;
+  letter-spacing: -0.48px;
+  line-height: normal;
+  text-align: center;
 }
 
 .homepagebutton:hover {
-    background-color: var(--accent-color);
-    color: #ffffff;
+  background-color: var(--accent-color);
+  color: #ffffff;
 }
 
+.details {
+  font-family: "Roboto Mono", monospace;
+  font-weight: 400;
+  line-height: 1.8;
+  font-size: 13px;
+  letter-spacing: 2%;
+  padding: 24px;
+  margin-top: 70px;
+}
+
+.social-links {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-content: center;
+  padding: 20px;
+}
+
+.social-link {
+  background-color: #DB6F51;
+  opacity: 0.8;
+  border: none;
+  color: white;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: black; 
+}
+
+@media (max-width: 800px) {
+  .hero {
+    padding: 70px 0 0px;
+  }
+
+  .headline {
+    font-size: 69px;
+  }
+
+  .nav li {
+    font-size: 12px;
+  }
+
+  .details {
+    margin-top: 30px;
+  }
+
+}
 
