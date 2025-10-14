@@ -41,18 +41,81 @@ body {
 .hero-subheading {
   font-family: var(--body-font);
   font-size: 16px;
-  margin: 12px 0 0;
-  letter-spacing: 0;
+}
 
+.hero-link {
+  text-decoration: none;
+}
+
+.hero-link:hover {
+  color: black;
+  text-decoration: underline;
+}
+
+.hero-cta {
+  margin-top: 20px; 
+  gap:8px;
+}
+
+.hero-button {
+  padding: 11px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  height: 48x;
+  line-height: 24px;
+  font-family: var(--subheading-font);
+  font-size: 16px;
+  border-bottom-width: 1px;
+  opacity: 80%;
+  margin-bottom: 12px;
+}
+
+.hero-button:hover {
+  background-color: black;
+  opacity: 100%;
+}
+
+.hero-image {
+  border-radius: 5%;
+  object-fit: cover;
+}
+
+.logo-group {
+  margin: 48px 0;
+  text-align: center;
+}
+
+.logo-label {
+  margin: 0 0 16px;
+  font-family: var(--subheading-font);
+  letter-spacing: 0.125px;
+  line-height: 16px;
+  font-size: 12px;
+}
+
+.logo-logos {
+  display: grid;
+  width: 100%;
+  height: auto;
+  gap: 30px 24px;
+  place-items: center;
+  row-gap: 30px;
+  column-gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--row-gap) var(--column-gap);
+}
+
+.logo-logos img {
+  filter: grayscale(100%);
+}
+
+.logo-logos img:hover {
+  filter: grayscale(0%);
 }
 
 
-
-.skills {
-  background-color: #f6f5f4;
-  border-radius: 15px;
-  padding: 30px;
-}
 
 .personal-story-video {
   display: flex;
@@ -114,22 +177,5 @@ h6 {
   margin-top: 3rem;
 }
 
-.bi-linkedin,
-.bi-envelope-fill,
-.bi-twitter-x {
-  margin-right: 5px;
-  size: 50px;
-}
 
-.bi-twitter-x:hover,
-.bi-envelope-fill:hover,
-.bi-linkedin:hover {
-  color: var(--accent-color);
-}
 
-@media (max-width: 800px) {
-  h2 {
-    text-align: center;
-    display: none;
-  }
-}
