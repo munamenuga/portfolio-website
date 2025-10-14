@@ -9,7 +9,7 @@ body {
 
 .layout-container {
   margin: 0 auto;
-  padding: 0 32px; 
+  padding: 0 32px;
   max-width: 1274px;
   width: 100%;
 }
@@ -18,7 +18,7 @@ body {
   margin-top: 80px;
   line-height: 24px;
   margin-bottom: 32px;
-  letter-spacing: normal; 
+  letter-spacing: normal;
 }
 
 .hero-heading {
@@ -43,6 +43,11 @@ body {
   font-size: 16px;
 }
 
+.hero-subheading p {
+  text-align: justify;
+  line-height: 16px;
+}
+
 .hero-link {
   text-decoration: none;
 }
@@ -53,8 +58,8 @@ body {
 }
 
 .hero-cta {
-  margin-top: 20px; 
-  gap:8px;
+  margin-top: 20px;
+  gap: 8px;
 }
 
 .hero-button {
@@ -115,7 +120,75 @@ body {
   filter: grayscale(0%);
 }
 
+.section {
+  margin: 4rem 0;
+}
 
+.section-header {
+  margin-bottom: 30px;
+}
+
+.section-heading {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: -0.5px;
+  max-inline-size: 24ch;
+}
+
+.section-header-cta {
+  margin-top: 16px;
+}
+
+.section-header-cta a {
+  text-decoration: none;
+  font-family: var(--subheading-font);
+}
+
+.section-header-cta a:hover {
+  text-decoration: underline;
+  color: black;
+}
+
+.section-video {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+  margin-bottom: 24px;
+}
+
+.video-frame {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.section-quote {
+  text-align: center;
+  margin: 32px;
+}
+
+.quote-quote {
+  text-indent: 0;
+  margin: 0;
+}
+
+.quote {
+  font-size: 22px;
+  margin: 0;
+  text-wrap: balance;
+  color: black;
+}
+
+.quote::before {
+  box-sizing: border-box;
+  content: open-quote;
+}
+
+.quote::after {
+  content: close-quote;
+  box-sizing: border-box;
+}
 
 .personal-story-video {
   display: flex;
@@ -176,6 +249,3 @@ h6 {
   width: 100v;
   margin-top: 3rem;
 }
-
-
-
