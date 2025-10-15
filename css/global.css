@@ -20,11 +20,23 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "LyonText-Regular";
+  src: url("../fonts/LyonText-Regular.woff2")
+       format("woff2"),
+    url("../fonts/LyonText-Regular.woff")
+        format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
   --header-font: "pp_editorial_newultralight";
   --subheading-font: "Inter Tight", sans-serif;
   --body-font: "Roboto", serif;
   --nav-font: "Suisse-Intl-Mono";
+  --quote-font: "LyonText-Regular";
   --theme-color: #dd3403;
   --body-color: #fffbf5;
   --accent-color: #FE501F;

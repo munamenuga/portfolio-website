@@ -165,7 +165,10 @@ body {
 
 .section-quote {
   text-align: center;
-  margin: 32px;
+  line-height: 24px;
+  text-size-adjust: 100%;
+  margin: 32px auto;
+  max-width: 768px;
 }
 
 .quote-quote {
@@ -174,10 +177,12 @@ body {
 }
 
 .quote {
+  font-family: var(--quote-font);
   font-size: 22px;
+  line-height: 28px;
   margin: 0;
   text-wrap: balance;
-  color: black;
+  color: #191918;
 }
 
 .quote::before {
@@ -190,37 +195,105 @@ body {
   box-sizing: border-box;
 }
 
-.personal-story-video {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 40px 0;
+.quote-caption {
+  width: fit-content;
+  margin: 16px auto 0;
+  color: black;
 }
 
-.button {
-  background-color: black;
-  font-family: "Roboto Mono", monospace;
-  color: white;
-  border: none;
-  border-radius: 24px;
-  padding: 12px 24px;
-  font-size: 16px;
+.quote-logo {
+  width: 100%;
+  height: auto;
+  margin: 0 auto 16px;
+  display: block;
+  max-width: 113px;
 }
 
-.button:hover {
-  background-color: var(--accent-color);
-  color: white;
+.quote-author {
+  font-family: var(--subheading-font);
+  letter-spacing: 0.125px;
+  font-weight: 600;
+  line-height: 16px;
+  margin: 0;
 }
 
-h6 {
+.quote-author-title {
+  font-family: var(--subheading-font);
+  letter-spacing: 0.125px;
   font-weight: 400;
+  line-height: 16px;
+  margin: 0;
 }
 
-.amazon-logo {
-  display: flex;
-  justify-content: center;
-  padding: 8px;
+footer {
+  background-color:#fcf3f0;
 }
+
+.footer-outer::before {
+  content: "";
+  display: block;
+  border-top: 1px solid #0000001a;
+}
+
+.analytics-scroll-point {
+  display: inline;
+}
+
+.footer-inner {
+  padding: 40px 60px 32px;
+  margin: 0 auto;
+  max-width: 1316px;
+  font-family: var(--subheading-font);
+}
+
+.footer-header {
+  font-family: var(--subheading-font);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: -0.5px;
+  max-inline-size: 24ch;
+}
+
+.footer-summary {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.footer-links a {
+  color: black;
+}
+
+.footer-links a:hover {
+   color: grey;
+}
+
+.footer-social {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+}
+
+.social-link {
+  background-color: #DB6F51;
+  border: none;
+  color: white;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-link:hover {
+  background-color: black;
+}
+
+
+
 
 .testimonial-card {
   background-color: #f6f5f4;
@@ -242,10 +315,9 @@ h6 {
   box-shadow: none;
 }
 
-.full-divider {
-  border: none;
-  height: 2px;
-  background-color: black;
-  width: 100v;
-  margin-top: 3rem;
+@media (max-width: 800px) {
+  .hero-heading {
+    font-size: 35px;
+  }
+
 }
